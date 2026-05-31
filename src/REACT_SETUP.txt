@@ -1,0 +1,5 @@
+When you move src back to your React project, run:
+
+npm install react-router-dom bootstrap
+
+Then start with: npm start
